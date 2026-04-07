@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [LaunchBrowerser]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="suitdemo.TC001_VerifyClassTest">
+        <methods>
+          <include name="LaunchBrowser"/>
+        </methods>
+      </class> <!-- suitdemo.TC001_VerifyClassTest -->
+      <class name="suitdemo.TC002_VerifyClassTest">
+        <methods>
+          <include name="LaunchBrowser"/>
+        </methods>
+      </class> <!-- suitdemo.TC002_VerifyClassTest -->
+      <class name="suitdemo.TC005_VerifyClassTest">
+        <methods>
+          <include name="LaunchBrowser"/>
+        </methods>
+      </class> <!-- suitdemo.TC005_VerifyClassTest -->
+      <class name="suitdemo.TC003_VerifyClassTest">
+        <methods>
+          <include name="LaunchBrowser"/>
+        </methods>
+      </class> <!-- suitdemo.TC003_VerifyClassTest -->
+      <class name="suitdemo.TC004_VerifyClassTest">
+        <methods>
+          <include name="LaunchBrowser"/>
+        </methods>
+      </class> <!-- suitdemo.TC004_VerifyClassTest -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [LaunchBrowerser] -->
